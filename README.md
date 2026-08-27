@@ -8,7 +8,6 @@
 
 - Estefano Polizzi 110075
 - Santiago Bautista Trezeguet 110343
-- Agustin Pérez Romano 109367
 
 ---
 
