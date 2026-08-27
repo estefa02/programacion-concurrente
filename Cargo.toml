@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "common",
+    "estacion",
+    "usuario",
+    "pagos",
+]
+resolver = "2"

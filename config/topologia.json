@@ -1,0 +1,26 @@
+{
+  "pagos": { "addr": "127.0.0.1:9000" },
+  "monto_seguridad": 5000.0,
+  "timeout_heartbeat_secs": 5,
+  "timeout_alerta_horas": 24,
+  "timeout_robo_horas": 72,
+  "tick_robo_mins": 60,
+  "timeout_2pc_secs": 10,
+  "zonas": [
+    {
+      "zona_id": "palermo",
+      "estaciones": [
+        { "id": 1, "addr": "127.0.0.1:8001", "ubicacion": [-34.5795, -58.4220], "slots": 15 },
+        { "id": 3, "addr": "127.0.0.1:8003", "ubicacion": [-34.5834, -58.4177], "slots": 12 },
+        { "id": 5, "addr": "127.0.0.1:8005", "ubicacion": [-34.5751, -58.4270], "slots": 20 }
+      ]
+    },
+    {
+      "zona_id": "belgrano",
+      "estaciones": [
+        { "id": 2, "addr": "127.0.0.1:8002", "ubicacion": [-34.5627, -58.4567], "slots": 10 },
+        { "id": 4, "addr": "127.0.0.1:8004", "ubicacion": [-34.5590, -58.4610], "slots": 18 }
+      ]
+    }
+  ]
+}
